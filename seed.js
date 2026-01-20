@@ -14,8 +14,8 @@ async function seed() {
     try {
         // 1. Choose credentials for your “pre-defined” user
         const username = 'admin';
-        const email = 'alice@example.com';
-        const plainPassword = 'MySecretPass'; // ← change this to whatever you want
+        const email = 'admin@moheligaminglicense.com';
+        const plainPassword = 'moheligaminglicense@132'; // ← change this to whatever you want
 
         // 2. Check if that user already exists
         const existing = await User.findOne({
